@@ -1,0 +1,4 @@
+Boundary RMSE (Manual Cepstrum vs Wav2Vec2): 0.0163 seconds
+Manual boundary count: 14
+Model boundary count:  48
+Transcription: HE HOPED THERE WOULD BE STEW FOR DINNER TURN IP

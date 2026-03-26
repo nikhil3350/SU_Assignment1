@@ -1,0 +1,15 @@
+model:
+  n_mfcc: 40
+  hidden_dim: 128
+  embed_dim: 64
+  num_speakers: 40
+
+training:
+  batch_size: 16
+  learning_rate: 0.001
+  epochs: 10
+  orthogonality_weight: 0.1
+
+dataset:
+  split: test-clean
+  sample_rate: 16000
